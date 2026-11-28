@@ -30,7 +30,7 @@ hybrid_attn_anchors = 16
 hybrid_attn_points = 32
 hybrid_attn_init = 0
 
-grid_size = [tpv_h_*scale_h, tpv_w_*scale_w, tpv_z_*scale_z]
+grid_size = [tpv_w_*scale_w, tpv_h_*scale_h, tpv_z_*scale_z]
 nbr_class = 17
 
 self_cross_layer = dict(
